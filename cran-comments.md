@@ -7,6 +7,12 @@ by the valgrindExtra checks of the Dire package
 It also includes two earlier changes that were not yet released: `lbfgs()` is
 faster for problems with many parameters, and the vignette is built with knitr.
 
+The submission is made by Noah Song, a contributor, at the request of the
+maintainer, Antonio Coppola, who will confirm it.
+
+The maintainer's email address changed from acoppola@stanford.edu to
+antonio.coppola@chicagobooth.edu, because he moved to the University of Chicago.
+
 The source package was built with `R CMD build --compact-vignettes=both`.
 
 ## Test environments
@@ -22,8 +28,7 @@ The source package was built with `R CMD build --compact-vignettes=both`.
 0 errors | 0 warnings | 1 note
 
 * checking CRAN incoming feasibility: "New maintainer". The maintainer is the
-  same person. Only the email address changed, from acoppola@stanford.edu to
-  acoppola@g.harvard.edu.
+  same person with a new email address (see above).
 
 ## valgrind
 
