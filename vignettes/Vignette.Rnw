@@ -446,11 +446,9 @@ likelihood.include <- 'Rcpp::NumericVector lhood(SEXP xs, SEXP env){
   arma::vec y = Rcpp::as<arma::vec>(e["y"]);
   double prec = Rcpp::as<double>(e["prec"]);
   arma::mat Xbeta = X * par;
-  double sum1 = sum(y % Xbeta - log(1 + exp(Xbeta)));
-  arma::mat sum2 = sum(pow(par, 2 * prec));
-  arma::vec out = -(sum1 - 0.5 * sum2);
-  Rcpp::NumericVector ret = Rcpp::as<Rcpp::NumericVector>(wrap(out));
-  return ret;
+  double sum1 = accu(y % Xbeta - log(1 + exp(Xbeta)));
+  double sum2 = accu(pow(par, 2 * prec));
+  return Rcpp::NumericVector::create(-(sum1 - 0.5 * sum2));
 }
 '
 
