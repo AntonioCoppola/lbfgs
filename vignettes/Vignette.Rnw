@@ -22,7 +22,7 @@
 \def\citeshort#1{(\citeauthor{#1} \citeyear{#1})}
 \newcommand\citea{\citeauthor}
 
-\author{Antonio Coppola\\ Stanford University \And 
+\author{Antonio Coppola\\ University of Chicago \And 
         Brandon M. Stewart\\ Princeton University}
 \title{\pkg{lbfgs}: Efficient L-BFGS and OWL-QN Optimization in \proglang{R}}
 
@@ -32,10 +32,11 @@
 
 \Address{
   Antonio Coppola\\
-  Stanford Institute for Economic Policy Research\\
-  Stanford University\\
-  366 Galvez Street, Stanford, CA, USA\\
-  E-mail: \email{acoppola@stanford.edu} \\
+  Booth School of Business\\
+  University of Chicago\\
+  5807 South Woodlawn Avenue, Chicago, IL, USA\\
+  E-mail: \email{antonio.coppola@chicagobooth.edu}\\
+  URL: \url{https://www.antoniocoppola.org}\\
   \\
   Brandon M. Stewart\\
   Department of Sociology\\
