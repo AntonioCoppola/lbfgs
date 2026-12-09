@@ -1,9 +1,9 @@
 ## Resubmission
 
-This is a resubmission of version 1.2.3. The incoming check reported URLs in
-`inst/doc/Vignette.pdf` and `README.md` that were not in canonical form or had
-moved. They now use the canonical CRAN and R-project forms, DOIs, or the new
-location.
+This is a resubmission. Version 1.2.3 did not pass the incoming checks, because
+URLs in `inst/doc/Vignette.pdf` and `README.md` were not in canonical form or
+had moved. In version 1.2.4 they use the canonical CRAN and R-project forms,
+DOIs, or the new location.
 
 ## Submission
 
