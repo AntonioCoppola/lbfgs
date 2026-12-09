@@ -1,7 +1,7 @@
 Package: lbfgs
 Type: Package
 Title: Limited-Memory BFGS Optimization
-Version: 1.2.3
+Version: 1.2.4
 Authors@R: c(person("Antonio", "Coppola", role = c("aut", "cre", "cph"), email = "antonio.coppola@chicagobooth.edu"),
 	      person("Brandon", "Stewart", role = c("aut", "cph")),
 	      person("Naoaki", "Okazaki", role = c("aut", "cph")),
