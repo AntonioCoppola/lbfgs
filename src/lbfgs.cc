@@ -74,7 +74,7 @@ licence.
 #include "lbfgs.h"
 #include "evaluate.h"
 #include <Rcpp.h>
-#include <memory.h>
+#include <memory>
 
 #ifdef  _MSC_VER
 #define inline  __inline

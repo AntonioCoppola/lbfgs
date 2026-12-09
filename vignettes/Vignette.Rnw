@@ -22,8 +22,8 @@
 \def\citeshort#1{(\citeauthor{#1} \citeyear{#1})}
 \newcommand\citea{\citeauthor}
 
-\author{Antonio Coppola\\ Harvard University \And 
-        Brandon M. Stewart\\ Harvard University}
+\author{Antonio Coppola\\ University of Chicago \And 
+        Brandon M. Stewart\\ Princeton University}
 \title{\pkg{lbfgs}: Efficient L-BFGS and OWL-QN Optimization in \proglang{R}}
 
 \Plainauthor{Antonio Coppola, Brandon M. Stewart} %% comma-separated
@@ -32,17 +32,18 @@
 
 \Address{
   Antonio Coppola\\
-  Department of Government\\
-  Harvard University\\
-  1737 Cambridge St, Cambridge, MA, USA\\
-  E-mail: \email{acoppola@college.harvard.edu} \\
+  Booth School of Business\\
+  University of Chicago\\
+  5807 South Woodlawn Avenue, Chicago, IL, USA\\
+  E-mail: \email{antonio.coppola@chicagobooth.edu}\\
+  URL: \url{https://www.antoniocoppola.org}\\
   \\
   Brandon M. Stewart\\
-  Department of Government\\
-  Harvard University\\
-  1737 Cambridge St, Cambridge, MA, USA\\
-  E-mail: \email{bstewart@fas.harvard.edu}\\
-  URL: \url{http://scholar.harvard.edu/bstewart}\\
+  Department of Sociology\\
+  Princeton University\\
+  149 Wallace Hall, Princeton, NJ, USA\\
+  E-mail: \email{bms4@princeton.edu}\\
+  URL: \url{https://scholar.princeton.edu/bstewart/home}\\
 }
 
 
@@ -446,11 +447,9 @@ likelihood.include <- 'Rcpp::NumericVector lhood(SEXP xs, SEXP env){
   arma::vec y = Rcpp::as<arma::vec>(e["y"]);
   double prec = Rcpp::as<double>(e["prec"]);
   arma::mat Xbeta = X * par;
-  double sum1 = sum(y % Xbeta - log(1 + exp(Xbeta)));
-  arma::mat sum2 = sum(pow(par, 2 * prec));
-  arma::vec out = -(sum1 - 0.5 * sum2);
-  Rcpp::NumericVector ret = Rcpp::as<Rcpp::NumericVector>(wrap(out));
-  return ret;
+  double sum1 = accu(y % Xbeta - log(1 + exp(Xbeta)));
+  double sum2 = accu(pow(par, 2 * prec));
+  return Rcpp::NumericVector::create(-(sum1 - 0.5 * sum2));
 }
 '
 

@@ -5,3 +5,4 @@
 ^\.gitignore$
 ^vignettes/\.gitignore$
 ^testscripts
+^cran-comments\.md$
