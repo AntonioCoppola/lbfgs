@@ -5,7 +5,7 @@ A wrapper built around the [libLBFGS](http://www.chokkan.org/software/liblbfgs/)
 
 Installation and Usage
 -----
-Download the package tarball and build using R commands, or alternatively instally directly from Github using Hadley Wickham's [devtools](https://github.com/hadley/devtools) package. The R command is:
+Download the package tarball and build using R commands, or alternatively instally directly from Github using Hadley Wickham's [devtools](https://github.com/r-lib/devtools) package. The R command is:
 ```
 library(devtools)
 install_github("lbfgs", "AntonioCoppola")
