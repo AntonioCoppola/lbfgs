@@ -119,7 +119,7 @@ The algorithm exploits the fact that $L_1$-regularized objective functions will 
 
 \section{The lbfgs package} \label{sec:examples}
 
-The \pkg{lbfgs} package provides a general-purpose library for numerical optimization with L-BFGS and OWL-QN. As such, its syntax and usage closely mirror those of other popular packages for numerical optimization in \proglang{R}.\footnote{See for example the \href{http://cran.r-project.org/web/views/Optimization.html}{Optimization Taskview}}  While there are many alternatives for smooth unconstrained optimization, most optimization methods including an $L_1$ penalty are limited to end-user regression functions rather than general optimization frameworks. These functions can be more efficient than \pkg{lbfgs} for the particular problems they solve, but they do not allow easy extension or modification.
+The \pkg{lbfgs} package provides a general-purpose library for numerical optimization with L-BFGS and OWL-QN. As such, its syntax and usage closely mirror those of other popular packages for numerical optimization in \proglang{R}.\footnote{See for example the \href{https://CRAN.R-project.org/view=Optimization}{Optimization Taskview}}  While there are many alternatives for smooth unconstrained optimization, most optimization methods including an $L_1$ penalty are limited to end-user regression functions rather than general optimization frameworks. These functions can be more efficient than \pkg{lbfgs} for the particular problems they solve, but they do not allow easy extension or modification.
 
 The following list provides brief comparisons between \pkg{lbfsg} and several other packages:
 \begin{itemize}

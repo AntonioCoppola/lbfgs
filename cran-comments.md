@@ -1,3 +1,10 @@
+## Resubmission
+
+This is a resubmission. Version 1.2.3 did not pass the incoming checks, because
+URLs in `inst/doc/Vignette.pdf` and `README.md` were not in canonical form or
+had moved. In version 1.2.4 they use the canonical CRAN and R-project forms,
+DOIs, or the new location.
+
 ## Submission
 
 This release fixes a memory leak in `src/lbfgs.cc` and `src/evaluate.h` identified
@@ -6,9 +13,6 @@ by the valgrindExtra checks of the Dire package
 
 It also includes two earlier changes that were not yet released: `lbfgs()` is
 faster for problems with many parameters, and the vignette is built with knitr.
-
-The submission is made by Noah Song, a contributor, at the request of the
-maintainer, Antonio Coppola, who will confirm it.
 
 The maintainer's email address changed from acoppola@stanford.edu to
 antonio.coppola@chicagobooth.edu, because he moved to the University of Chicago.

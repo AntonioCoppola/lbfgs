@@ -1,4 +1,4 @@
-# lbfgs 1.2.3
+# lbfgs 1.2.4
 
 * Fixed a memory leak in the C++ routine behind `lbfgs()`. Each call allocated
   two evaluator objects (one for the objective, one for the gradient) and never
@@ -12,3 +12,4 @@
 * The vignette is built with knitr (#1, Benjamin Christoffersen), and its
   RcppArmadillo example compiles with current versions of Armadillo
   (Noah Song).
+* The links in the vignette and in `README.md` use their current addresses.
